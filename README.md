@@ -8,15 +8,24 @@ I like projects where performance, correctness, and real-world constraints all m
 
 ## Open Source and Team Contributions
 
-I have contributed to multi-author repositories across systems programming, compilers, networking, and hardware-oriented projects. A few public examples:
+I have contributed to multi-author and organization repositories across systems programming, compilers, networking, FPGA acceleration, and low-latency engineering. I try to make the contribution trail explicit: repo links, commit-history links, contributor counts, and the engineering areas I owned.
 
-| Project | Role | Stack | Contribution Signal |
+| Project | Role | Stack | Evidence |
 | --- | --- | --- | --- |
-| [langproc-lab](https://github.com/vortexisalpha/langproc-lab) | Contributor | C++, RISC-V, compiler design | 38 commits in a 7-contributor compiler repository |
-| [Multithreaded-Chat-Application](https://github.com/vortexisalpha/Multithreaded-Chat-Application) | Top contributor | C, sockets, multithreading | 130 commits out of 152 total commits |
-| [Lab3-FSM](https://github.com/vortexisalpha/Lab3-FSM) | Contributor | Digital systems, FSM design | Multi-contributor hardware/systems repository |
+| [Quick-Mafs/Magnetic-Pendulum-Accelerator](https://github.com/Quick-Mafs/Magnetic-Pendulum-Accelerator) | Top contributor | SystemVerilog, AXI-DMA, Python, Unity/C# | Public team FPGA accelerator; implemented pipelined fixed-point compute, binary TCP streaming, and visualization tooling |
+| [Information-Processing/trading_indicators](https://github.com/Information-Processing/trading_indicators) | Team lead / contributor | FPGA, Python, PYNQ, C++ | Public team low-latency trading system using FPGA acceleration and live order book data |
+| [langproc-lab](https://github.com/vortexisalpha/langproc-lab) | Contributor | C++, RISC-V, compiler design | [38 commits](https://github.com/vortexisalpha/langproc-lab/commits?author=vortexisalpha) in a 7-contributor compiler repository |
+| [Multithreaded-Chat-Application](https://github.com/vortexisalpha/Multithreaded-Chat-Application) | Top contributor | C, sockets, multithreading | [130 commits](https://github.com/vortexisalpha/Multithreaded-Chat-Application/commits?author=vortexisalpha) out of 152 total commits |
+| [Lab3-FSM](https://github.com/vortexisalpha/Lab3-FSM) | Contributor | Digital systems, FSM design | [Multi-contributor](https://github.com/vortexisalpha/Lab3-FSM/commits?author=vortexisalpha) hardware/systems repository |
 
-I am actively working on making more organization and team contributions public where permitted, especially projects involving FPGA systems, compiler infrastructure, and low-latency engineering.
+If a repository is public, I prefer linking directly to the commit history or contribution surface rather than only listing the project name. That makes it easier to verify what I built and where I contributed.
+
+## Contribution Areas
+
+- FPGA acceleration: fixed-point pipelines, DSP utilization, AXI-DMA transfer paths, binary TCP streaming, and performance benchmarking.
+- Compiler infrastructure: parser and AST design, semantic analysis, type checking, optimization passes, RISC-V code generation, Dockerized testing, and CI.
+- Low-latency systems: order book processing, multithreaded networking, socket protocols, synchronization, and real-time feature pipelines.
+- ML systems: evaluation pipelines, pose-estimation benchmarking, embeddings, clustering, and feedback loops for model improvement.
 
 ## Featured Engineering Work
 
@@ -24,6 +33,7 @@ I am actively working on making more organization and team contributions public 
 
 Built a 12-lane Q4.14 FPGA accelerator with 21-stage pipelines, using 98.2% of DSP resources at an overclocked 110 MHz.
 
+- Public team repository: [Quick-Mafs/Magnetic-Pendulum-Accelerator](https://github.com/Quick-Mafs/Magnetic-Pendulum-Accelerator)
 - Cut runtime from 61,878 seconds to 7.10 seconds, an 8,715x speedup.
 - Reduced energy use by roughly 3,100x compared with the CPU baseline.
 - Replaced Flask transfer with AXI-DMA and a custom binary TCP path, reducing frame transfer latency from 1 us/byte to 42 ns/byte.
@@ -33,6 +43,7 @@ Built a 12-lane Q4.14 FPGA accelerator with 21-stage pipelines, using 98.2% of D
 
 Led a team building a low-latency trading system using PYNQ-Z1 FPGAs and live Binance order book data.
 
+- Public team repository: [Information-Processing/trading_indicators](https://github.com/Information-Processing/trading_indicators)
 - Engineered a feature pipeline using 17 order book microstructure signals for 2-second price prediction.
 - Implemented online learning through incremental outer-product updates on FPGA.
 - Achieved around 18x average speedup, 68x peak speedup, and 57.6% live directional accuracy.
